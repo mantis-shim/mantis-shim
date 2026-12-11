@@ -26,7 +26,7 @@ For over a year I worked as a full stack developer and server admin at MB Fouraf
   <li>Maintained the Linux server behind these projects: Nginx, systemd, cron jobs, performance fixes</li>
 </ul>
 
-<h2>Personal and university projects</h2>
+<h2>Personal projects</h2>
 <ul>
   <li><a href="https://github.com/mantis-shim/Alpinisto-draugas"><strong>Alpinisto-draugas</strong></a>: AI hiking recommendations and gear tracking, university team project (SvelteKit, MongoDB)</li>
   <li><a href="https://github.com/mantis-shim/LinkUp"><strong>LinkUp</strong></a>: web app for finding people to do activities with (SvelteKit, MySQL)</li>
