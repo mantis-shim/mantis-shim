@@ -61,6 +61,7 @@ For over a year I worked as a full stack developer and server admin at MB Fouraf
 
 <h2>Tech I use</h2>
 <strong>Main:</strong> Python, SvelteKit, MySQL, Redis, Linux
+<br>
 <strong>Also:</strong> PostgreSQL, MongoDB, Java, C++, Wordpress (PHP)
 
 <h3>Contact</h3>
