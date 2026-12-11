@@ -1,4 +1,4 @@
-<h1>Hi, I'm Mantas</h1>
+<h1>Labas! I'm Mantas</h1>
 Full stack developer and server administrator from Vilnius, Lithuania. Fourth-year Software Engineering student at VILNIUS TECH.
 <br><br>
 For over a year I worked as a full stack developer and server admin at MB Fouraflow. That code is private, so the repos here are personal and university projects.
